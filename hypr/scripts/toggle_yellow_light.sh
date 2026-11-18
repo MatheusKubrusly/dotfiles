@@ -7,8 +7,8 @@ then
     pkill gammastep
     notify-send "Screen Temperature" "Blue Light Filter: OFF" -i display
 else
-    # If it's not, start it with a warm 3500K (Yellow Mode)
+    # If it's not, start it with a warm (Yellow Mode)
     # The "&" at the end is crucial so it runs in the background
-    gammastep -O 3000 &
-    notify-send "Screen Temperature" "Yellow Mode: ON (3000K)" -i display
+    gammastep -O 3200 &
+    notify-send "Screen Temperature" "Yellow Mode: ON" -i display
 fi

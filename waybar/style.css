@@ -90,3 +90,10 @@ window#waybar {
     color: #32a852;
     font-weight: bold; /* Matches the bold text of your clock */
 }
+
+
+#submap {
+    background-color: #c0392b;
+    color: #ffffff;
+    padding: 0 10px;
+}

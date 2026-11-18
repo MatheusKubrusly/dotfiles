@@ -6,7 +6,7 @@
     "margin-top": 0,
     "margin-bottom": 0,
     
-    "modules-left": ["hyprland/workspaces", "hyprland/window"],
+    "modules-left": ["hyprland/workspaces", "hyprland/window", "hyprland/submap"],
     "modules-center": ["clock"],
     "modules-right": ["battery", "network", "bluetooth"],
 
@@ -53,5 +53,10 @@
         "format": "BT[{status}]",
         "format-connected": "BT[{device_alias}]",
         "format-disabled": "BT[OFF]"
+    },
+    
+    "hyprland/submap": {
+    	"format": "WINDOWS {}",
+    	"tooltip": false
     }
 }
